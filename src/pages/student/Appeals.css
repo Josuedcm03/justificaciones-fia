@@ -1,0 +1,21 @@
+/* Appeals – page-specific styles */
+
+.appeals-page {
+  max-width: 900px;
+}
+
+.appeals-empty {
+  text-align: center;
+  padding: var(--space-2xl) var(--space-lg);
+}
+
+.appeals-empty-icon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: var(--space-sm);
+}
+
+.appeals-empty p {
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+}

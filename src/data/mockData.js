@@ -1,0 +1,232 @@
+// Mock data for Justifia prototype
+// Datos ficticios realistas para la UAM Nicaragua
+
+export const currentUser = {
+  estudiante: {
+    nombre: 'María José',
+    apellido: 'López Gutiérrez',
+    email: 'mlopez@uamv.edu.ni',
+    cif: '2024-0347',
+    carrera: 'Ingeniería en Sistemas',
+    iniciales: 'ML',
+  },
+  secretaria: {
+    nombre: 'Carmen',
+    apellido: 'Rodríguez',
+    email: 'crodriguez@uam.edu.ni',
+    iniciales: 'CR',
+  },
+  docente: {
+    nombre: 'Dr. Roberto',
+    apellido: 'Martínez Alemán',
+    email: 'rmartinez@uam.edu.ni',
+    iniciales: 'RM',
+  },
+  coordinacion: {
+    nombre: 'Lic. Patricia',
+    apellido: 'Hernández',
+    email: 'phernandez@uam.edu.ni',
+    iniciales: 'PH',
+  },
+};
+
+export const carreras = [
+  'Ingeniería en Sistemas',
+  'Derecho',
+  'Administración de Empresas',
+  'Mercadeo y Publicidad',
+  'Arquitectura',
+  'Ingeniería Industrial',
+  'Psicología',
+  'Comunicación Social',
+  'Contaduría Pública',
+  'Diplomacia y Relaciones Internacionales',
+];
+
+export const asignaturas = [
+  { id: 1, nombre: 'Programación Orientada a Objetos', docente: 'Dr. Roberto Martínez Alemán' },
+  { id: 2, nombre: 'Base de Datos II', docente: 'Ing. Patricia Solís' },
+  { id: 3, nombre: 'Cálculo Diferencial', docente: 'MSc. Fernando Ruiz' },
+  { id: 4, nombre: 'Ingeniería de Software', docente: 'Ing. Claudia Mendoza' },
+  { id: 5, nombre: 'Redes de Computadoras', docente: 'Ing. Marcos Delgado' },
+];
+
+export const solicitudes = [
+  {
+    id: 'SOL-2024-001',
+    estudiante: 'María José López Gutiérrez',
+    cif: '2024-0347',
+    carrera: 'Ingeniería en Sistemas',
+    asignatura: 'Programación Orientada a Objetos',
+    docente: 'Dr. Roberto Martínez Alemán',
+    fechaAusencia: '2024-11-05',
+    tipoConstancia: 'Constancia médica',
+    motivo: 'Cita médica de emergencia en Hospital Metropolitano. Se adjunta constancia emitida por el centro médico con sello y firma del doctor tratante.',
+    archivo: 'constancia_medica_mlopez.pdf',
+    archivoSize: '245 KB',
+    estado: 'pendiente',
+    fechaCreacion: '2024-11-06',
+    fechaRevision: null,
+    respuestaSecretaria: null,
+  },
+  {
+    id: 'SOL-2024-002',
+    estudiante: 'María José López Gutiérrez',
+    cif: '2024-0347',
+    carrera: 'Ingeniería en Sistemas',
+    asignatura: 'Base de Datos II',
+    docente: 'Ing. Patricia Solís',
+    fechaAusencia: '2024-10-28',
+    tipoConstancia: 'Carta laboral',
+    motivo: 'Reunión obligatoria de trabajo que no pudo ser reprogramada. Se adjunta carta del empleador confirmando la asistencia requerida.',
+    archivo: 'carta_laboral_mlopez.pdf',
+    archivoSize: '180 KB',
+    estado: 'aprobada',
+    fechaCreacion: '2024-10-29',
+    fechaRevision: '2024-10-30',
+    respuestaSecretaria: 'Documentación válida. Se aprueba la justificación conforme al reglamento académico, artículo 34.',
+  },
+  {
+    id: 'SOL-2024-003',
+    estudiante: 'María José López Gutiérrez',
+    cif: '2024-0347',
+    carrera: 'Ingeniería en Sistemas',
+    asignatura: 'Cálculo Diferencial',
+    docente: 'MSc. Fernando Ruiz',
+    fechaAusencia: '2024-10-15',
+    tipoConstancia: 'Otro',
+    motivo: 'Participación en evento deportivo universitario representando a la UAM en torneo interuniversitario.',
+    archivo: 'convocatoria_deportiva.pdf',
+    archivoSize: '320 KB',
+    estado: 'rechazada',
+    fechaCreacion: '2024-10-16',
+    fechaRevision: '2024-10-18',
+    respuestaSecretaria: 'La documentación presentada no cumple con los requisitos del artículo 34 del reglamento. Se requiere carta oficial de la dirección de deportes de la universidad.',
+  },
+  {
+    id: 'SOL-2024-004',
+    estudiante: 'Carlos Eduardo Pérez Ramos',
+    cif: '2024-0521',
+    carrera: 'Derecho',
+    asignatura: 'Derecho Civil I',
+    docente: 'Dr. Alberto Gómez',
+    fechaAusencia: '2024-11-04',
+    tipoConstancia: 'Constancia médica',
+    motivo: 'Consulta médica programada con especialista. Se adjunta certificado médico oficial.',
+    archivo: 'certificado_medico_cperez.pdf',
+    archivoSize: '198 KB',
+    estado: 'pendiente',
+    fechaCreacion: '2024-11-05',
+    fechaRevision: null,
+    respuestaSecretaria: null,
+  },
+  {
+    id: 'SOL-2024-005',
+    estudiante: 'Ana Lucía Morales Díaz',
+    cif: '2023-0892',
+    carrera: 'Administración de Empresas',
+    asignatura: 'Finanzas Corporativas',
+    docente: 'MBA. Sandra Castillo',
+    fechaAusencia: '2024-11-01',
+    tipoConstancia: 'Constancia de defunción',
+    motivo: 'Fallecimiento de familiar cercano (abuela materna). Se adjunta acta de defunción.',
+    archivo: 'acta_defuncion.pdf',
+    archivoSize: '156 KB',
+    estado: 'aprobada',
+    fechaCreacion: '2024-11-02',
+    fechaRevision: '2024-11-02',
+    respuestaSecretaria: 'Se aprueba justificación por duelo familiar conforme al reglamento académico.',
+  },
+  {
+    id: 'SOL-2024-006',
+    estudiante: 'Diego Alejandro Vega Torres',
+    cif: '2024-0103',
+    carrera: 'Ingeniería en Sistemas',
+    asignatura: 'Redes de Computadoras',
+    docente: 'Ing. Marcos Delgado',
+    fechaAusencia: '2024-10-22',
+    tipoConstancia: 'Constancia médica',
+    motivo: 'Intervención quirúrgica ambulatoria. Se presenta constancia hospitalaria con periodo de reposo indicado.',
+    archivo: 'constancia_hospital_dvega.pdf',
+    archivoSize: '275 KB',
+    estado: 'aprobada',
+    fechaCreacion: '2024-10-23',
+    fechaRevision: '2024-10-24',
+    respuestaSecretaria: 'Documentación verificada. Justificación aprobada. Se notificará al docente para reprogramación.',
+  },
+];
+
+export const apelaciones = [
+  {
+    id: 'APE-2024-001',
+    solicitudId: 'SOL-2024-003',
+    asignatura: 'Cálculo Diferencial',
+    motivo: 'Se adjunta carta oficial de la Dirección de Deportes de la UAM confirmando la convocatoria y participación obligatoria en el torneo interuniversitario.',
+    archivo: 'carta_direccion_deportes.pdf',
+    archivoSize: '290 KB',
+    estado: 'pendiente',
+    fechaCreacion: '2024-10-20',
+  },
+];
+
+export const reprogramaciones = [
+  {
+    id: 'REP-2024-001',
+    solicitudId: 'SOL-2024-002',
+    estudiante: 'María José López Gutiérrez',
+    asignatura: 'Base de Datos II',
+    evaluacion: 'Segundo Parcial',
+    fechaOriginal: '2024-10-28',
+    estado: 'pendiente',
+  },
+  {
+    id: 'REP-2024-002',
+    solicitudId: 'SOL-2024-006',
+    estudiante: 'Diego Alejandro Vega Torres',
+    asignatura: 'Redes de Computadoras',
+    evaluacion: 'Laboratorio #4',
+    fechaOriginal: '2024-10-22',
+    estado: 'completada',
+    fechaReprogramada: '2024-11-05',
+    hora: '10:00 AM',
+    aula: 'Lab. 204',
+  },
+];
+
+export const estudiantesRiesgo = [
+  { nombre: 'María José López Gutiérrez', carrera: 'Ing. Sistemas', solicitudes: 3, apelaciones: 1, riesgo: 'medio' },
+  { nombre: 'Pedro Antonio Ruiz', carrera: 'Derecho', solicitudes: 5, apelaciones: 2, riesgo: 'alto' },
+  { nombre: 'Ana Lucía Morales Díaz', carrera: 'Administración', solicitudes: 1, apelaciones: 0, riesgo: 'bajo' },
+  { nombre: 'Carlos Eduardo Pérez', carrera: 'Derecho', solicitudes: 2, apelaciones: 0, riesgo: 'bajo' },
+  { nombre: 'Sofía Valentina Ortega', carrera: 'Mercadeo', solicitudes: 4, apelaciones: 1, riesgo: 'medio' },
+  { nombre: 'Diego Alejandro Vega', carrera: 'Ing. Sistemas', solicitudes: 6, apelaciones: 3, riesgo: 'alto' },
+  { nombre: 'Valentina Reyes Mora', carrera: 'Psicología', solicitudes: 1, apelaciones: 0, riesgo: 'bajo' },
+  { nombre: 'Luis Fernando Espinoza', carrera: 'Arquitectura', solicitudes: 3, apelaciones: 1, riesgo: 'medio' },
+];
+
+export const tiposConstancia = [
+  'Constancia médica',
+  'Carta laboral',
+  'Constancia de defunción',
+  'Constancia judicial/legal',
+  'Carta de organización estudiantil',
+  'Otro',
+];
+
+export const kpis = {
+  totalSolicitudes: 147,
+  cumplimientoReglamentario: 94,
+  alertasTempranas: 8,
+  carrerasMayorVolumen: 'Derecho',
+  tiempoPromedioResolucion: '1.8 días',
+  tasaAprobacion: 78,
+};
+
+export const solicitudesPorMes = [
+  { mes: 'Jun', total: 12 },
+  { mes: 'Jul', total: 8 },
+  { mes: 'Ago', total: 22 },
+  { mes: 'Sep', total: 35 },
+  { mes: 'Oct', total: 42 },
+  { mes: 'Nov', total: 28 },
+];
